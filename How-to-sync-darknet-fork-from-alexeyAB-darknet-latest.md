@@ -1,1 +1,0 @@
-Usefull documentation: [https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork)
